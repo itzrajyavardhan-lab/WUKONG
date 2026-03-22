@@ -1,0 +1,41 @@
+body{
+    background-image: url("img.jpeg");
+    background-size:cover;
+    background-position: center;
+    margin: 0;
+    height: 100vh;
+}
+
+p{
+    color:white;
+    font-family: 'Michroma', sans-serif;    
+    font-size: x-large;     
+}
+
+.font{
+    font-family: "Passero One",sans-sarif;
+    font-size: xx-large;
+}
+
+button{
+    background-color: rgb(225, 189, 98);
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    height: 50px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+.container{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100vh;
+    padding-right: 50px;
+}
+
+.content{
+    text-align: center;
+}
